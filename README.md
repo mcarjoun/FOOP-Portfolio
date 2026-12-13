@@ -1,7 +1,7 @@
 # [Your Full Name]: FOOP Portfolio
 
-> One short line about you. Example: Grade 12 Pre-CS learner who likes solving problems with Java.
-
+> Grade 12 Pre-CSer learning the basics of Java!!
+> 
 **School:** Ateneo de Davao University Senior High School
 **Course:** Fundamentals of Object-Oriented Programming (Java)
 **School Year:** 2026-2027
@@ -10,7 +10,7 @@
 
 ## About Me
 
-Hi! I'm **[your first name]**. In two or three sentences, tell the reader who you are and what you hope to take in college.
+Hi! I'm **Mariam Arjoun**. I'm a student from AdDU looking to take BS Computer Engineering. I've been interested in computer parts from a young age, and would love to base my career around them!
 
 ---
 
@@ -38,11 +38,11 @@ Hi! I'm **[your first name]**. In two or three sentences, tell the reader who yo
 ## My Journey in Pre-CS
 
 ### Before and after
-Before this strand, I thought programming was ...
-Now, programming for me is ...
+Before this strand, I thought programming was out of my reach. I knew it was accessible, but I didn't think I had what it took to be a good programmer.
+Now, programming for me has become a set of tools I could use in order to solve an issue or create a new experience! Learning the basics of Java really demystified most of the field for me.
 
 ### The program I'm proudest of
-...
+Our Performance Task where we made a basic Java program, a printing shop receipt-maker! I quite liked making something from scratch that could be used in the real world, and deciding the features that go in it.
 
 ### The program that almost made me give up
 ...
