@@ -59,7 +59,7 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ### Topic 1: Java Basics
 - **What I learned:** The basics of Java! Data types, variables, simple syntax...
 - **What was hard, and what helped:** During our very first activity, writing Hello World, I couldn't figure out how to properly run my .java file through CMD. Taking a moment to recheck everything I had done allowed me to realise I forgot to name the file with .java at the end.
-- **My best program here:** [Samal Day Trip Budget](01-Java-Basics/Samal Day Trip Budget (Hard)/Budget.java)
+- **My best program here:** [[Samal Day Trip Budget](01-Java-Basics/Samal Day Trip Budget (Hard)/Budget.java)](https://github.com/mcarjoun/FOOP-Portfolio/blob/2a71c80a47ce9b3ebaa5ec5cd49445d714f80199/01-Java-Basics/Samal%20Day%20Trip%20Budget%20(Hard)/Budget.java)
 
 ### Topic 2: Control Structures
 - **What I learned:** How to make programs that were capable of more complex functions; giving them the ability to make decisions! 
