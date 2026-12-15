@@ -69,7 +69,7 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ### Topic 3: Methods and Arrays
 - **What I learned:** How to make my own method, & how to use arrays
 - **What was hard, and what helped:** Arrays confused me a bit, since the syntax for basic things was slightly different. Comparing and contrasting to previous code I made helped me better understand how exactly the syntax differed and how I should write it.
-- **My best program here:** [03 - Methods and Array/Hands-On Activity/Numbers.java](03-Methods-and-Arrays)
+- **My best program here:** [03 - Methods and Array/Grades Classification](03 - Methods and Array/Grades Classification)
 
 ### Topic 4: Classes and Objects
 - **What I learned:** Proper object-oriented programming!! How to make separate classes to avoid re-writing code, and how to use them.
